@@ -92,7 +92,9 @@
 |---                |---             |---                             |
 |  `id`             | integer        | not null, primary key          |
 |  `name`           | string         | not null, indexed              |
+|  `movie_id`       | integer        | not null, foreign_key          |
 |  `created_at`     | datetime       | not null                       |
 |  `updated_at`     | datetime       | not null                       |
 
 * indexed on `name`
+* `movie_id` references `movies`
