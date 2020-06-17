@@ -33,6 +33,7 @@
 |---                |---             |---                             |
 |  `id`             | integer        | not null, primary key          |
 |  `title`          | string         | not null, indexed              |
+|  `description`    | string         | not null              |
 |  `type `          | string         | not null, indexed              |
 |  `year`           | integer        | not null                       |
 |  `rating`         | integer        | not null                       |
