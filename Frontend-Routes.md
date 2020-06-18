@@ -23,10 +23,10 @@
   * `profileForm`
 * `/browse/shows`
   * `showIndex`
-  * `showIndexItem`
+    * `showIndexItem`
 * `/browse/movies`
   * `movieIndex`
-  * `movieIndexItem`
+    * `movieIndexItem`
 * `/browse/my-list`
   * `listVideoIndex`
-  * `listVideoIndexItem`
+    * `listVideoIndexItem`
