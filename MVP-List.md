@@ -11,6 +11,7 @@ NasFlix, a netflix clone is an application where you can watch all your favorite
    * User can view trailer of a movie by hovering over it. 
 ### 4. Genres (06/27/2020, 1 day)
    * User can view videos based on genres.
+   * Video are grouped by genres.
 ### 5. Search (06/28/2020, 1 day)
    * User can search by title.
    * User can search by genres.
