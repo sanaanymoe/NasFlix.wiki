@@ -17,9 +17,9 @@
   * `GET /api/videos` - returns all relevant videos
   * `GET /api/videos/:id` - returns a video
 ### lists
-  * `GET /api/lists/:profile_id` - returns all videos in the specific profile's list
-  * `POST /api/lists/:profile_id/:video_id` - adds a video to the specific profile's list
-  * `DELETE /api/lists/:profile_id/:video_id` - removes a video from the specific profile's list 
+  * `GET /api/users/user_id/profiles/:profile_id/list` - returns all videos in the specific profile's list
+  * `POST /api/users/user_id/profiles/:profile_id/list/:video_id` - adds a video to the specific profile's list
+  * `DELETE /api/users/user_id/profiles/:profile_id/list/:video_id` - removes a video from the specific profile's list 
 ### actors
   * `GET /api/videos/:video_id/actors` - returns actors of that specific movie
 ### castings
