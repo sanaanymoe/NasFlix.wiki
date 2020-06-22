@@ -3,7 +3,7 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### users
-  * `GET /api/users` - returns the user information 
+  * `GET /api/users/:id` - returns the user information 
   * `POST /api/users` - sign up
 ### session
   * `POST /api/session` - log in 
@@ -23,4 +23,4 @@
 ### castings
   * `GET /api/videos/:video_id/castings` - returns castings of that specific movie
 ### genres
-  * `GET /api/genres/:id` - returns all movies of the specific genre 
+  * `GET /api/genres/:id/videos` - returns all movies of the specific genre 
