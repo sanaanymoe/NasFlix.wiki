@@ -37,6 +37,7 @@
 |  `rating`         | string        | not null                       |
 |  `length`         | integer        | not null                       |
 |  `director_id`    | integer        | not null, indexed, foreign_key |
+|  `genre_id`       | integer        | not null, indexed, foreign_key |
 |  `created_at`     | datetime       | not null                       |
 |  `updated_at`     | datetime       | not null                       |
    
@@ -94,7 +95,6 @@
 |---                |---             |---                             |
 |  `id`             | integer        | not null, primary key          |
 |  `name`           | string         | not null, indexed              |
-|  `video_id`       | integer        | not null, foreign_key          |
 |  `created_at`     | datetime       | not null                       |
 |  `updated_at`     | datetime       | not null                       |
 
