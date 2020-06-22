@@ -1,3 +1,4 @@
+NasFlix, a netflix clone is an application where you can watch all your favorite movies and tv_shows, and save them to your list.  
 ### 1.  Hosting on Heroku (06/22/2020)
 ### 2. New account creation, login, and guest/demo login (06/23/2020, 2 days)
    * Users can sign up, sign in, log out.
