@@ -14,19 +14,19 @@
 * `/signup`
   * `SessionForm`
 * `/browse`
-  * `videoIndex`
-    * `videoIndexItem`
+  * `VideoIndex`
+    * `VideoIndexItem`
 * `/profiles`
-  * `profileIndex`
-    * `profileIndexItem`
+  * `ProfileIndex`
+    * `ProfileIndexItem`
 * `/profile/manage`
-  * `profileForm`
-* `/browse/shows`
-  * `showIndex`
-    * `showIndexItem`
-* `/browse/movies`
-  * `movieIndex`
-    * `movieIndexItem`
+  * `ProfileForm`
+* `/browse/shows` //I may use just one for shows and movies
+  * `ShowIndex`   
+    * `ShowIndexItem`
+* `/browse/movies` //I may use just one for shows and movies
+  * `MovieIndex`
+    * `MovieIndexItem`
 * `/browse/my-list`
-  * `listVideoIndex`
-    * `listVideoIndexItem`
+  * `ListVideoIndex`
+    * `ListVideoIndexItem`
